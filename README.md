@@ -1,5 +1,9 @@
 # Multi Platform Agent Research Brief Skill for Grok
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A multi platform agent research brief skill for Grok that briefs an agent to research a topic across web, video, and social sources lawfully with citations.
 
 This multi platform agent research brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable multi platform agent research brief workflow instead of improvising each time.
